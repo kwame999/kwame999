@@ -1,41 +1,17 @@
-# Hey, I'm Kwame 👋
+# Hey, I'm Kwame.
 
-Frontend engineer building fast, accessible, and production-ready 
-interfaces. I care about clean code, great UX, and shipping things 
-that actually work.
+Frontend engineer with a design background. I build accessible, production-ready interfaces with React, TypeScript and Next.js, from the design system to shipped code.
 
-## Featured Projects
+### Projects
 
-- [**Kiwi UI**](https://github.com/kwame999/kiwi-ui) - Open-source 
-  component registry & documentation platform. Built with Next.js, 
-  TypeScript, Tailwind, and a shadcn/ui-style CLI distribution system.
+- **[Kiwi UI](https://github.com/kwame999/kiwi-ui)**: Open-source React component library with polished micro-interactions, distributed through a self-hosted shadcn registry and CLI.
+- **[JTracker](https://github.com/kwame999/JTracker)**: AI-powered job tracker with a kanban dashboard, Supabase persistence, and a Gemini career coach grounded in your own application data.
+- **[Quick Palettes](https://github.com/kwame999/QuickPalettes)**: Published Figma plugin that generates accessible palettes and exports variables for CSS, SASS and Tailwind. Custom Webpack build, 35% smaller bundle.
+- **[Jsonai](https://github.com/kwame999/Jsonai)**: Experimental JS library that turns friendly plain-text syntax into structured JSON, for rapid prototyping and prompt engineering.
 
-- [**JTracker**](https://github.com/kwame999/jtracker) - AI-powered 
-  full-stack job tracking app. React 19, TypeScript, Supabase, 
-  PostgreSQL, and Gemini API integration with real-time data sync.
+### Stack
 
-- [**QuickPalettes**](https://github.com/kwame999/quickpalettes) - 
-  Published Figma plugin for generating accessible color palettes and exporting production-ready variables with modular TypeScript architecture and a 
-  custom Webpack pipeline. 35% bundle size reduction.
-
-## All Projects
-
-- [**Kiwi UI**](https://github.com/kwame999/kiwi-ui) - Open-source 
-  component registry & documentation platform. Built with Next.js, 
-  TypeScript, Tailwind, and a shadcn/ui-style CLI distribution system.
-
-- [**JTracker**](https://github.com/kwame999/jtracker) - AI-powered 
-  full-stack job tracking app. React 19, TypeScript, Supabase, 
-  PostgreSQL, and Gemini API integration with real-time data sync.
-
-- [**QuickPalettes**](https://github.com/kwame999/quickpalettes) - 
-  Published Figma plugin for generating accessible color palettes and exporting production-ready variables with modular TypeScript architecture and a 
-  custom Webpack pipeline. 35% bundle size reduction.
-
-- [**Jsonai**](https://github.com/kwame999/quickpalettes) - 
-  Lightweight experimental JavaScript library that converts a simple text (using friendly syntax) into structured JSON. Designed for rapid prototyping, and AI prompt engineering.
-
-## Stack
-
-**Frontend:** React · Next.js · TypeScript · Tailwind CSS · HTML5 · CSS3  
-**Tools:** Webpack · Vite · Supabase · PostgreSQL · Figma · Git
+**Frontend:** TypeScript · React · Next.js · Tailwind CSS · Motion · React Router   
+**Backend & data:** Node.js · Supabase · PostgreSQL  
+**Design & tooling:** Figma · Vite · Webpack · Git <br>
+**AI:** Claude Design · Claude Code · Codex
