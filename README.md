@@ -2,6 +2,10 @@
 
 Frontend engineer with a design background. I build accessible, production-ready interfaces with React, TypeScript and Next.js, from the design system to shipped code.
 
+### Experiance
+
+- **Sustainable Living Guide**: Frontend Developer & UX Lead
+
 ### Projects
 
 - **[Kiwi UI](https://github.com/kwame999/kiwi-ui)**: Open-source React component library with polished micro-interactions, distributed through a self-hosted shadcn registry and CLI.
@@ -9,9 +13,6 @@ Frontend engineer with a design background. I build accessible, production-ready
 - **[Quick Palettes](https://github.com/kwame999/QuickPalettes)**: Published Figma plugin that generates accessible palettes and exports variables for CSS, SASS and Tailwind. Custom Webpack build, 35% smaller bundle.
 - **[Jsonai](https://github.com/kwame999/Jsonai)**: Experimental JS library that turns friendly plain-text syntax into structured JSON, for rapid prototyping and prompt engineering.
 
-### Experiance
-
-- **Sustainable Living Guide**: Frontend Developer & UX Lead
 <hr>
 <h3>Stack</h3>
 
